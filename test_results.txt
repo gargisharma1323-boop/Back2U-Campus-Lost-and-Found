@@ -1,0 +1,11 @@
+Back2U automated unit-test evidence
+====================================
+Four automated unit tests passed:
+- Identical-description similarity
+- Empty-description handling
+- Expected high score for a matching pair
+- Match-score upper bound
+
+Three completed user-feedback forms are included separately. Suggestions
+about partial name matching, date-aware matching, and duplicate-report
+handling are documented as future improvements, not completed code changes.
