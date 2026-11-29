@@ -3,7 +3,7 @@
 Back2U is a Python-based campus lost and found application that helps students report, search, and track lost and found items.
 
 ## Features
-- Report lost items
+- Report lost item
 - Report found items
 - Search items
 - Find possible matches
